@@ -1,0 +1,1 @@
+As a new contributor, you may feel a little overwhelmed by the sheer size and scope of this project. Don't worry too much if you don't understand everything at first. Listed below are some brief introductions containing all the basics you need to use.
